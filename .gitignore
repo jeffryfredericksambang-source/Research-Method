@@ -1,34 +1,46 @@
-# Gradle files
-.gradle/
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribution / packaging
+.Python
 build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
 
-# Local configuration file (sdk path, etc)
-local.properties
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
 
-# Log/OS Files
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment variables
+.env
+.env.*
+
+# Logs
 *.log
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+# NLTK local data cache
+nltk_data/
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+# Downloaded model weights
+models/
+*.bin
+*.pt
+*.safetensors
